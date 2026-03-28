@@ -1,0 +1,14 @@
+C:\Users\HP\Music\Student-Score-Management-System\bin\Debug\net8.0\Student-Score-Management-System.exe
+C:\Users\HP\Music\Student-Score-Management-System\bin\Debug\net8.0\Student-Score-Management-System.deps.json
+C:\Users\HP\Music\Student-Score-Management-System\bin\Debug\net8.0\Student-Score-Management-System.runtimeconfig.json
+C:\Users\HP\Music\Student-Score-Management-System\bin\Debug\net8.0\Student-Score-Management-System.dll
+C:\Users\HP\Music\Student-Score-Management-System\bin\Debug\net8.0\Student-Score-Management-System.pdb
+C:\Users\HP\Music\Student-Score-Management-System\obj\Debug\net8.0\Student-Score-Management-System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Music\Student-Score-Management-System\obj\Debug\net8.0\Student-Score-Management-System.AssemblyInfoInputs.cache
+C:\Users\HP\Music\Student-Score-Management-System\obj\Debug\net8.0\Student-Score-Management-System.AssemblyInfo.cs
+C:\Users\HP\Music\Student-Score-Management-System\obj\Debug\net8.0\Student-Score-Management-System.csproj.CoreCompileInputs.cache
+C:\Users\HP\Music\Student-Score-Management-System\obj\Debug\net8.0\Student-Score-Management-System.dll
+C:\Users\HP\Music\Student-Score-Management-System\obj\Debug\net8.0\refint\Student-Score-Management-System.dll
+C:\Users\HP\Music\Student-Score-Management-System\obj\Debug\net8.0\Student-Score-Management-System.pdb
+C:\Users\HP\Music\Student-Score-Management-System\obj\Debug\net8.0\Student-Score-Management-System.genruntimeconfig.cache
+C:\Users\HP\Music\Student-Score-Management-System\obj\Debug\net8.0\ref\Student-Score-Management-System.dll
